@@ -1,0 +1,1214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Privacy Policy for Queen Master mobile game by Bhavy (Astadhyayi). Information on data collection, third-party services, retention, and user rights.">
+  <meta name="author" content="Bhavy (Astadhyayi)">
+  <meta name="robots" content="index, follow">
+  <title>Privacy Policy | Queen Master by Bhavy</title>
+  <style>
+    /* CSS Reset & Design System Variables */
+    :root {
+      --bg-body: #f8fafc;
+      --bg-surface: #ffffff;
+      --bg-sidebar: #ffffff;
+      --bg-accent-subtle: #f1f5f9;
+      --bg-highlight: #eff6ff;
+      
+      --text-main: #0f172a;
+      --text-secondary: #334155;
+      --text-muted: #64748b;
+      
+      --accent: #1e3a8a;
+      --accent-hover: #1e40af;
+      --accent-ring: #3b82f6;
+      --accent-badge-bg: #dbeafe;
+      --accent-badge-text: #1e40af;
+      
+      --border-color: #e2e8f0;
+      --border-strong: #cbd5e1;
+      
+      --font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+      --max-width-content: 800px;
+      --sidebar-width: 280px;
+      
+      --radius-sm: 6px;
+      --radius-md: 10px;
+      --radius-lg: 14px;
+      
+      --shadow-sm: 0 1px 2px 0 rgba(15, 23, 42, 0.05);
+      --shadow-md: 0 4px 6px -1px rgba(15, 23, 42, 0.08), 0 2px 4px -2px rgba(15, 23, 42, 0.04);
+      --shadow-lg: 0 10px 15px -3px rgba(15, 23, 42, 0.08), 0 4px 6px -4px rgba(15, 23, 42, 0.04);
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg-body: #090d16;
+        --bg-surface: #111827;
+        --bg-sidebar: #0f172a;
+        --bg-accent-subtle: #1e293b;
+        --bg-highlight: #1e3a8a25;
+        
+        --text-main: #f8fafc;
+        --text-secondary: #cbd5e1;
+        --text-muted: #94a3b8;
+        
+        --accent: #60a5fa;
+        --accent-hover: #93c5fd;
+        --accent-ring: #60a5fa;
+        --accent-badge-bg: #1e3a8a;
+        --accent-badge-text: #93c5fd;
+        
+        --border-color: #1e293b;
+        --border-strong: #334155;
+      }
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      background-color: var(--bg-body);
+      color: var(--text-main);
+      font-family: var(--font-family);
+      line-height: 1.65;
+      font-weight: 400;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* Accessibility Focus States */
+    a:focus-visible, button:focus-visible, input:focus-visible {
+      outline: 2px solid var(--accent-ring);
+      outline-offset: 2px;
+      border-radius: var(--radius-sm);
+    }
+
+    /* Top Navigation Bar */
+    .top-bar {
+      background-color: var(--bg-surface);
+      border-bottom: 1px solid var(--border-color);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .top-bar-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0.75rem 1.5rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    .brand-meta {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    .app-icon {
+      width: 32px;
+      height: 32px;
+      background: var(--accent);
+      color: #ffffff;
+      border-radius: var(--radius-sm);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      font-size: 1rem;
+      letter-spacing: -0.5px;
+      flex-shrink: 0;
+    }
+
+    .brand-titles {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .app-name {
+      font-weight: 700;
+      font-size: 1rem;
+      color: var(--text-main);
+      line-height: 1.2;
+    }
+
+    .dev-byline {
+      font-size: 0.8125rem;
+      color: var(--text-muted);
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .btn-action {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.375rem;
+      padding: 0.4rem 0.75rem;
+      background-color: var(--bg-accent-subtle);
+      color: var(--text-secondary);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-sm);
+      font-size: 0.8125rem;
+      font-weight: 500;
+      cursor: pointer;
+      transition: all 0.15s ease;
+      text-decoration: none;
+    }
+
+    .btn-action:hover {
+      background-color: var(--border-color);
+      color: var(--text-main);
+    }
+
+    .btn-action svg {
+      width: 14px;
+      height: 14px;
+      fill: currentColor;
+    }
+
+    /* Mobile TOC Toggle Bar */
+    .mobile-toc-bar {
+      display: none;
+      background: var(--bg-surface);
+      border-bottom: 1px solid var(--border-color);
+      padding: 0.625rem 1.25rem;
+    }
+
+    .mobile-toc-btn {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0.5rem 0.875rem;
+      background-color: var(--bg-accent-subtle);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-sm);
+      color: var(--text-secondary);
+      font-size: 0.875rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .mobile-toc-menu {
+      display: none;
+      background: var(--bg-surface);
+      border-bottom: 1px solid var(--border-color);
+      max-height: 50vh;
+      overflow-y: auto;
+      padding: 0.5rem 1rem 1rem;
+    }
+
+    .mobile-toc-menu.open {
+      display: block;
+    }
+
+    .mobile-toc-menu a {
+      display: block;
+      padding: 0.5rem 0.75rem;
+      color: var(--text-secondary);
+      text-decoration: none;
+      font-size: 0.875rem;
+      border-radius: var(--radius-sm);
+    }
+
+    .mobile-toc-menu a:hover,
+    .mobile-toc-menu a.active {
+      background: var(--bg-highlight);
+      color: var(--accent);
+      font-weight: 600;
+    }
+
+    /* Page Layout Container */
+    .page-container {
+      max-width: 1200px;
+      margin: 0 auto;
+      width: 100%;
+      display: flex;
+      flex: 1;
+      padding: 2rem 1.5rem 4rem;
+      gap: 2.5rem;
+    }
+
+    /* Sticky Sidebar Navigation */
+    .sidebar {
+      width: var(--sidebar-width);
+      flex-shrink: 0;
+      align-self: flex-start;
+      position: sticky;
+      top: 4.5rem;
+      max-height: calc(100vh - 6rem);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .sidebar-card {
+      background-color: var(--bg-sidebar);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-md);
+      padding: 1.25rem;
+      box-shadow: var(--shadow-sm);
+      overflow-y: auto;
+    }
+
+    .sidebar-title {
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--text-muted);
+      margin-bottom: 0.75rem;
+      padding-bottom: 0.5rem;
+      border-bottom: 1px solid var(--border-color);
+    }
+
+    .toc-search {
+      margin-bottom: 0.875rem;
+    }
+
+    .toc-search-input {
+      width: 100%;
+      padding: 0.4rem 0.625rem;
+      font-size: 0.8125rem;
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-sm);
+      background-color: var(--bg-body);
+      color: var(--text-main);
+    }
+
+    .toc-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.125rem;
+    }
+
+    .toc-link {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.4rem 0.625rem;
+      font-size: 0.8125rem;
+      color: var(--text-secondary);
+      text-decoration: none;
+      border-radius: var(--radius-sm);
+      transition: all 0.15s ease;
+      line-height: 1.3;
+    }
+
+    .toc-num {
+      font-size: 0.75rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      width: 1.5rem;
+      flex-shrink: 0;
+    }
+
+    .toc-text {
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .toc-link:hover {
+      background-color: var(--bg-accent-subtle);
+      color: var(--text-main);
+    }
+
+    .toc-link.active {
+      background-color: var(--bg-highlight);
+      color: var(--accent);
+      font-weight: 600;
+    }
+
+    .toc-link.active .toc-num {
+      color: var(--accent);
+    }
+
+    /* Main Content Area */
+    .content-area {
+      flex: 1;
+      max-width: var(--max-width-content);
+      min-width: 0; /* Prevents overflow in flexbox */
+    }
+
+    /* Main Header Card */
+    .doc-header-card {
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-lg);
+      padding: 2.25rem 2rem;
+      margin-bottom: 2rem;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .doc-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.375rem;
+      padding: 0.25rem 0.625rem;
+      background-color: var(--accent-badge-bg);
+      color: var(--accent-badge-text);
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      border-radius: 999px;
+      margin-bottom: 1rem;
+    }
+
+    .doc-title {
+      font-size: 2.125rem;
+      font-weight: 800;
+      color: var(--text-main);
+      letter-spacing: -0.02em;
+      line-height: 1.25;
+      margin-bottom: 1.25rem;
+    }
+
+    .meta-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 1rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--border-color);
+    }
+
+    .meta-item {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .meta-label {
+      font-size: 0.75rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--text-muted);
+      margin-bottom: 0.25rem;
+    }
+
+    .meta-value {
+      font-size: 0.9375rem;
+      font-weight: 600;
+      color: var(--text-main);
+    }
+
+    .meta-value a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    .meta-value a:hover {
+      text-decoration: underline;
+    }
+
+    /* Preamble Notice Card */
+    .preamble-box {
+      background-color: var(--bg-surface);
+      border-left: 4px solid var(--accent);
+      border-top: 1px solid var(--border-color);
+      border-right: 1px solid var(--border-color);
+      border-bottom: 1px solid var(--border-color);
+      border-radius: var(--radius-md);
+      padding: 1.25rem 1.5rem;
+      margin-bottom: 2rem;
+      font-size: 0.96875rem;
+      color: var(--text-secondary);
+      box-shadow: var(--shadow-sm);
+    }
+
+    /* Section Component Styling */
+    .policy-section {
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-md);
+      padding: 1.75rem 2rem;
+      margin-bottom: 1.5rem;
+      box-shadow: var(--shadow-sm);
+      scroll-margin-top: 5.5rem;
+      transition: border-color 0.2s ease;
+    }
+
+    .policy-section:target {
+      border-color: var(--accent-ring);
+      box-shadow: var(--shadow-md);
+    }
+
+    .section-header {
+      display: flex;
+      align-items: baseline;
+      gap: 0.75rem;
+      margin-bottom: 1rem;
+      padding-bottom: 0.75rem;
+      border-bottom: 1px solid var(--border-color);
+    }
+
+    .section-num {
+      font-size: 0.875rem;
+      font-weight: 700;
+      color: var(--accent);
+      background-color: var(--accent-badge-bg);
+      padding: 0.15rem 0.5rem;
+      border-radius: var(--radius-sm);
+      flex-shrink: 0;
+    }
+
+    .section-title {
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--text-main);
+      letter-spacing: -0.01em;
+    }
+
+    .section-body {
+      color: var(--text-secondary);
+      font-size: 0.96875rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    .section-body p {
+      line-height: 1.65;
+    }
+
+    .section-body ul {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.625rem;
+      padding-left: 0.25rem;
+    }
+
+    .section-body li {
+      position: relative;
+      padding-left: 1.5rem;
+      line-height: 1.6;
+    }
+
+    .section-body li::before {
+      content: "";
+      position: absolute;
+      left: 0.375rem;
+      top: 0.65rem;
+      width: 5px;
+      height: 5px;
+      background-color: var(--accent);
+      border-radius: 50%;
+    }
+
+    .section-body a {
+      color: var(--accent);
+      font-weight: 500;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    .section-body a:hover {
+      color: var(--accent-hover);
+    }
+
+    /* Structured Highlight Callouts for Legal Scannability */
+    .retention-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 0.75rem;
+      margin-top: 0.5rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .retention-card {
+      background-color: var(--bg-body);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-sm);
+      padding: 0.875rem 1rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.375rem;
+    }
+
+    .retention-type {
+      font-weight: 700;
+      font-size: 0.875rem;
+      color: var(--text-main);
+    }
+
+    .retention-duration {
+      display: inline-block;
+      font-size: 0.8125rem;
+      font-weight: 600;
+      color: var(--accent-badge-text);
+      background-color: var(--accent-badge-bg);
+      padding: 0.15rem 0.5rem;
+      border-radius: 4px;
+      width: fit-content;
+    }
+
+    .retention-desc {
+      font-size: 0.8125rem;
+      color: var(--text-muted);
+    }
+
+    .links-list {
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+      margin-top: 0.5rem;
+    }
+
+    .external-link-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0.625rem 1rem;
+      background-color: var(--bg-body);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-sm);
+      color: var(--accent);
+      font-weight: 600;
+      font-size: 0.875rem;
+      text-decoration: none;
+      transition: all 0.15s ease;
+    }
+
+    .external-link-btn:hover {
+      background-color: var(--bg-highlight);
+      border-color: var(--accent-ring);
+    }
+
+    .external-link-btn svg {
+      width: 14px;
+      height: 14px;
+      fill: currentColor;
+    }
+
+    .email-highlight-box {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      background-color: var(--bg-body);
+      border: 1px dashed var(--border-strong);
+      border-radius: var(--radius-md);
+      padding: 1rem 1.25rem;
+      margin-top: 0.5rem;
+    }
+
+    .email-address {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-weight: 600;
+      font-size: 0.9375rem;
+      color: var(--accent);
+    }
+
+    /* Footer */
+    .page-footer {
+      background-color: var(--bg-surface);
+      border-top: 1px solid var(--border-color);
+      padding: 2.5rem 1.5rem;
+      margin-top: auto;
+    }
+
+    .footer-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.75rem;
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 0.875rem;
+    }
+
+    .footer-dev {
+      font-weight: 600;
+      color: var(--text-secondary);
+    }
+
+    /* Toast Notification for Copy */
+    .toast {
+      position: fixed;
+      bottom: 2rem;
+      right: 2rem;
+      background-color: var(--text-main);
+      color: var(--bg-surface);
+      padding: 0.75rem 1.25rem;
+      border-radius: var(--radius-md);
+      font-size: 0.875rem;
+      font-weight: 600;
+      box-shadow: var(--shadow-lg);
+      transform: translateY(150%);
+      transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+      z-index: 1000;
+    }
+
+    .toast.show {
+      transform: translateY(0);
+    }
+
+    /* Responsive Breakpoints */
+    @media (max-width: 900px) {
+      .sidebar {
+        display: none;
+      }
+
+      .mobile-toc-bar {
+        display: block;
+      }
+
+      .page-container {
+        padding: 1.25rem 1rem 3rem;
+      }
+
+      .doc-header-card {
+        padding: 1.5rem 1.25rem;
+      }
+
+      .doc-title {
+        font-size: 1.75rem;
+      }
+
+      .policy-section {
+        padding: 1.25rem 1.25rem;
+      }
+
+      .email-highlight-box {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+    }
+
+    /* Print Stylesheet for Clean Hardcopy / PDF */
+    @media print {
+      .top-bar, .sidebar, .mobile-toc-bar, .header-actions, .toast {
+        display: none !important;
+      }
+
+      body {
+        background-color: #ffffff !important;
+        color: #000000 !important;
+        font-size: 11pt;
+      }
+
+      .page-container {
+        padding: 0 !important;
+        max-width: 100% !important;
+      }
+
+      .doc-header-card, .policy-section, .preamble-box {
+        border: none !important;
+        box-shadow: none !important;
+        padding: 0 0 1.5rem 0 !important;
+        margin-bottom: 1.5rem !important;
+        background: transparent !important;
+      }
+
+      .policy-section {
+        page-break-inside: avoid;
+      }
+
+      .section-header {
+        border-bottom: 1px solid #000000 !important;
+      }
+
+      .section-num {
+        background: none !important;
+        color: #000000 !important;
+        padding: 0 !important;
+      }
+
+      a {
+        text-decoration: none !important;
+        color: #000000 !important;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Navigation & Branding Bar -->
+  <header class="top-bar">
+    <div class="top-bar-inner">
+      <div class="brand-meta">
+        <div class="app-icon" aria-hidden="true">Q</div>
+        <div class="brand-titles">
+          <span class="app-name">Queen Master</span>
+          <span class="dev-byline">By Bhavy (Astadhyayi)</span>
+        </div>
+      </div>
+      <div class="header-actions">
+        <button class="btn-action" id="copyEmailBtn" title="Copy Contact Email">
+          <svg viewBox="0 0 24 24"><path d="M16 1H4c-1.1 0-2 .9-2 2v14h2V3h12V1zm3 4H8c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h11c1.1 0 2-.9 2-2V7c0-1.1-.9-2-2-2zm0 16H8V7h11v14z"/></svg>
+          <span>Copy Email</span>
+        </button>
+        <button class="btn-action" onclick="window.print()" title="Print or Save PDF">
+          <svg viewBox="0 0 24 24"><path d="M19 8H5c-1.66 0-3 1.34-3 3v6h4v4h12v-4h4v-6c0-1.66-1.34-3-3-3zm-3 11H8v-5h8v5zm3-7c-.55 0-1-.45-1-1s.45-1 1-1 1 .45 1 1-.45 1-1 1zm-1-9H6v4h12V3z"/></svg>
+          <span>Print</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Collapsible Table of Contents Bar -->
+  <div class="mobile-toc-bar">
+    <button class="mobile-toc-btn" id="mobileTocToggle" aria-expanded="false">
+      <span>Table of Contents</span>
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6z"/></svg>
+    </button>
+  </div>
+  <nav class="mobile-toc-menu" id="mobileTocMenu" aria-label="Mobile Navigation">
+    <a href="#info-collection">01. Information Collection and Use</a>
+    <a href="#cookies">02. Cookies and Tracking Technologies</a>
+    <a href="#your-rights">03. Your Rights</a>
+    <a href="#california-rights">04. Your California Privacy Rights (CCPA/CPRA)</a>
+    <a href="#third-party">05. Third Party Access</a>
+    <a href="#international">06. International Data Transfers</a>
+    <a href="#opt-out">07. Opt-Out Rights</a>
+    <a href="#retention">08. Data Retention Policy</a>
+    <a href="#children">09. Children</a>
+    <a href="#security">10. Security</a>
+    <a href="#breach">11. Data Breach Notification</a>
+    <a href="#changes">12. Changes</a>
+    <a href="#consent">13. Your Consent</a>
+    <a href="#contact">14. Contact Us</a>
+  </nav>
+
+  <!-- Main Content Layout Container -->
+  <div class="page-container">
+    
+    <!-- Sticky Desktop Sidebar Navigation -->
+    <aside class="sidebar">
+      <div class="sidebar-card">
+        <div class="sidebar-title">Table of Contents</div>
+        <div class="toc-search">
+          <input type="text" id="tocSearchInput" class="toc-search-input" placeholder="Search policy..." aria-label="Filter policy sections">
+        </div>
+        <ul class="toc-list" id="desktopTocList">
+          <li><a href="#info-collection" class="toc-link"><span class="toc-num">01</span><span class="toc-text">Information Collection</span></a></li>
+          <li><a href="#cookies" class="toc-link"><span class="toc-num">02</span><span class="toc-text">Cookies & Tracking</span></a></li>
+          <li><a href="#your-rights" class="toc-link"><span class="toc-num">03</span><span class="toc-text">Your Rights</span></a></li>
+          <li><a href="#california-rights" class="toc-link"><span class="toc-num">04</span><span class="toc-text">California Rights (CCPA)</span></a></li>
+          <li><a href="#third-party" class="toc-link"><span class="toc-num">05</span><span class="toc-text">Third Party Access</span></a></li>
+          <li><a href="#international" class="toc-link"><span class="toc-num">06</span><span class="toc-text">International Transfers</span></a></li>
+          <li><a href="#opt-out" class="toc-link"><span class="toc-num">07</span><span class="toc-text">Opt-Out Rights</span></a></li>
+          <li><a href="#retention" class="toc-link"><span class="toc-num">08</span><span class="toc-text">Data Retention</span></a></li>
+          <li><a href="#children" class="toc-link"><span class="toc-num">09</span><span class="toc-text">Children's Privacy</span></a></li>
+          <li><a href="#security" class="toc-link"><span class="toc-num">10</span><span class="toc-text">Security</span></a></li>
+          <li><a href="#breach" class="toc-link"><span class="toc-num">11</span><span class="toc-text">Breach Notification</span></a></li>
+          <li><a href="#changes" class="toc-link"><span class="toc-num">12</span><span class="toc-text">Changes</span></a></li>
+          <li><a href="#consent" class="toc-link"><span class="toc-num">13</span><span class="toc-text">Your Consent</span></a></li>
+          <li><a href="#contact" class="toc-link"><span class="toc-num">14</span><span class="toc-text">Contact Us</span></a></li>
+        </ul>
+      </div>
+    </aside>
+
+    <!-- Content Column -->
+    <main class="content-area">
+      
+      <!-- Primary Header Card -->
+      <header class="doc-header-card">
+        <div class="doc-badge">Official Document</div>
+        <h1 class="doc-title">Privacy Policy</h1>
+        
+        <div class="meta-grid">
+          <div class="meta-item">
+            <span class="meta-label">Application</span>
+            <span class="meta-value">Queen Master</span>
+          </div>
+          <div class="meta-item">
+            <span class="meta-label">Developer</span>
+            <span class="meta-value">Bhavy</span>
+          </div>
+          <div class="meta-item">
+            <span class="meta-label">Service Provider</span>
+            <span class="meta-value">Astadhyayi</span>
+          </div>
+          <div class="meta-item">
+            <span class="meta-label">Effective Date</span>
+            <span class="meta-value">July 26, 2026</span>
+          </div>
+        </div>
+      </header>
+
+      <!-- Policy Preamble -->
+      <section class="preamble-box" aria-label="Privacy Policy Overview">
+        <p>This privacy policy applies to the N-Queens Puzzle app for mobile devices, together with any related services operated by Astadhyayi (collectively, the "Application"). Astadhyayi is hereby referred to as the "Service Provider".</p>
+      </section>
+
+      <!-- Section 1 -->
+      <article class="policy-section" id="info-collection">
+        <div class="section-header">
+          <span class="section-num">01</span>
+          <h2 class="section-title">Information Collection and Use</h2>
+        </div>
+        <div class="section-body">
+          <p>The Application collects information when you download and use it. This information may include details such as:</p>
+          <ul>
+            <li>Your device's Internet Protocol (IP) address</li>
+            <li>The pages or screens of the Application that you visit, the time and date of your visit, and the time spent on those pages</li>
+            <li>The overall time spent on the Application</li>
+            <li>The mobile operating system you use</li>
+          </ul>
+        </div>
+      </article>
+
+      <!-- Section 2 -->
+      <article class="policy-section" id="cookies">
+        <div class="section-header">
+          <span class="section-num">02</span>
+          <h2 class="section-title">Cookies and Tracking Technologies</h2>
+        </div>
+        <div class="section-body">
+          <p>The Application or its third-party SDKs may use cookies, SDKs, pixels, and similar technologies to support functionality, analytics, or service delivery. Where required by applicable law, the Service Provider will obtain consent before using non-essential tracking technologies.</p>
+        </div>
+      </article>
+
+      <!-- Section 3 -->
+      <article class="policy-section" id="your-rights">
+        <div class="section-header">
+          <span class="section-num">03</span>
+          <h2 class="section-title">Your Rights</h2>
+        </div>
+        <div class="section-body">
+          <p>You may request access to, correction of, or deletion of your personal data held by the Service Provider. To exercise these rights, or to withdraw consent where processing is based on consent, contact the Service Provider at <a href="mailto:astadhyayi.agency@gmail.com">astadhyayi.agency@gmail.com</a>.</p>
+        </div>
+      </article>
+
+      <!-- Section 4 -->
+      <article class="policy-section" id="california-rights">
+        <div class="section-header">
+          <span class="section-num">04</span>
+          <h2 class="section-title">Your California Privacy Rights (CCPA/CPRA)</h2>
+        </div>
+        <div class="section-body">
+          <p>If you are a California resident, you have the right to know what personal information is collected, the right to delete personal information, the right to opt out of the sale or sharing of personal information, and the right to non-discrimination for exercising these rights. To exercise your CCPA/CPRA rights, contact the Service Provider at <a href="mailto:astadhyayi.agency@gmail.com">astadhyayi.agency@gmail.com</a>.</p>
+          <p>The Service Provider may use the information you provide to send important information, required notices, and, where permitted by law, marketing communications.</p>
+          <p>For a better experience while using the Application, the Service Provider may require you to provide certain personally identifiable information. The information the Service Provider requests will be retained and used as described in this privacy policy.</p>
+        </div>
+      </article>
+
+      <!-- Section 5 -->
+      <article class="policy-section" id="third-party">
+        <div class="section-header">
+          <span class="section-num">05</span>
+          <h2 class="section-title">Third Party Access</h2>
+        </div>
+        <div class="section-body">
+          <p>Only aggregated, anonymized data is periodically transmitted to external services to aid the Service Provider in improving the Application and their service. The Service Provider may share your information with third parties in the ways that are described in this privacy statement.</p>
+          <p>Please note that the Application utilizes third-party services that have their own Privacy Policy about handling data. Below are the links to the Privacy Policy of the third-party service providers used by the Application:</p>
+          
+          <div class="links-list">
+            <a href="https://policies.google.com/privacy?authuser=1" target="_blank" rel="noopener noreferrer" class="external-link-btn">
+              <span>Google Play Services</span>
+              <svg viewBox="0 0 24 24"><path d="M19 19H5V5h7V3H5c-1.11 0-2 .9-2 2v14c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2v-7h-2v7zM14 3v2h3.59l-9.83 9.83 1.41 1.41L19 6.41V10h2V3h-7z"/></svg>
+            </a>
+            <a href="https://www.google.com/search?q=https%3A%2F%2Fsupport.google.com%2Fadmob%2Fanswer%2F6128543%3Fhl%3Den-IN&authuser=1" target="_blank" rel="noopener noreferrer" class="external-link-btn">
+              <span>AdMob</span>
+              <svg viewBox="0 0 24 24"><path d="M19 19H5V5h7V3H5c-1.11 0-2 .9-2 2v14c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2v-7h-2v7zM14 3v2h3.59l-9.83 9.83 1.41 1.41L19 6.41V10h2V3h-7z"/></svg>
+            </a>
+          </div>
+
+          <p style="margin-top: 0.5rem;">The Service Provider may disclose User Provided and Automatically Collected Information:</p>
+          <ul>
+            <li>As required by law, such as to comply with a subpoena, or similar legal process;</li>
+            <li>When they believe in good faith that disclosure is necessary to protect their rights, protect your safety or the safety of others, investigate fraud, or respond to a government request;</li>
+            <li>With their trusted services providers who work on their behalf, do not have an independent use of the information the Service Provider discloses to them, and have agreed to adhere to the rules set forth in this privacy statement.</li>
+          </ul>
+        </div>
+      </article>
+
+      <!-- Section 6 -->
+      <article class="policy-section" id="international">
+        <div class="section-header">
+          <span class="section-num">06</span>
+          <h2 class="section-title">International Data Transfers</h2>
+        </div>
+        <div class="section-body">
+          <p>The Service Provider or its third-party service providers may transfer personal data to countries outside your country of residence, including outside the European Economic Area (EEA). Where applicable law requires safeguards for international transfers, the Service Provider will use appropriate mechanisms:</p>
+          <ul>
+            <li>Standard Contractual Clauses (SCCs) approved by the European Commission</li>
+            <li>Adequacy decisions or other legally recognized transfer mechanisms</li>
+            <li>Your consent, where required and legally permitted</li>
+          </ul>
+          <p>Data protection laws in other countries may differ from those in your jurisdiction. Where required by law, the Service Provider will apply appropriate safeguards and obtain any consent required for the transfer.</p>
+        </div>
+      </article>
+
+      <!-- Section 7 -->
+      <article class="policy-section" id="opt-out">
+        <div class="section-header">
+          <span class="section-num">07</span>
+          <h2 class="section-title">Opt-Out Rights</h2>
+        </div>
+        <div class="section-body">
+          <p>You can stop further collection of information from your mobile device by uninstalling the Application. Uninstalling will stop the Application from collecting data from your device, but it does not automatically delete information that has already been transmitted to the Service Provider or to third parties.</p>
+          <p>To request deletion of your personal data, to withdraw consent, or to exercise any of your rights, contact the Service Provider at <a href="mailto:astadhyayi.agency@gmail.com">astadhyayi.agency@gmail.com</a>.</p>
+        </div>
+      </article>
+
+      <!-- Section 8 -->
+      <article class="policy-section" id="retention">
+        <div class="section-header">
+          <span class="section-num">08</span>
+          <h2 class="section-title">Data Retention Policy</h2>
+        </div>
+        <div class="section-body">
+          <p>The Service Provider retains personal data based on its necessity for the stated purposes:</p>
+          
+          <div class="retention-grid">
+            <div class="retention-card">
+              <span class="retention-type">User Provided Data</span>
+              <span class="retention-duration">Use Duration + 12 Months</span>
+              <span class="retention-desc">Unless longer retention is required by law.</span>
+            </div>
+            <div class="retention-card">
+              <span class="retention-type">Automatically Collected</span>
+              <span class="retention-duration">Up to 24 Months</span>
+              <span class="retention-desc">Unless required for legal compliance.</span>
+            </div>
+            <div class="retention-card">
+              <span class="retention-type">Aggregated & Anonymized</span>
+              <span class="retention-duration">Indefinitely</span>
+              <span class="retention-desc">Data no longer identifies individual users.</span>
+            </div>
+            <div class="retention-card">
+              <span class="retention-type">Legal Compliance Data</span>
+              <span class="retention-duration">As Law Requires</span>
+              <span class="retention-desc">Retained for legal statutory periods.</span>
+            </div>
+          </div>
+
+          <p>You may request deletion of your personal data, subject to any legal obligation to retain it. If you want the Service Provider to delete User Provided Data submitted through the Application, please contact them at <a href="mailto:astadhyayi.agency@gmail.com">astadhyayi.agency@gmail.com</a>. Please note that some User Provided Data may be required for the Application to function properly.</p>
+        </div>
+      </article>
+
+      <!-- Section 9 -->
+      <article class="policy-section" id="children">
+        <div class="section-header">
+          <span class="section-num">09</span>
+          <h2 class="section-title">Children</h2>
+        </div>
+        <div class="section-body">
+          <p>The Application is not intended for children under 16 years of age, or such higher age as required by applicable law. The Service Provider does not knowingly solicit data from children or market the Application to them.</p>
+          <p>Where parental or guardian consent is required under applicable law, the Application is not intended for use without that consent. The Service Provider does not knowingly collect personally identifiable information from children under 16 years of age in violation of applicable law. In the event the Service Provider discovers that a child has provided personal information, the Service Provider will immediately delete this from their servers. If you are a parent or guardian and you are aware that your child has provided the Service Provider with personal information, please contact the Service Provider (<a href="mailto:astadhyayi.agency@gmail.com">astadhyayi.agency@gmail.com</a>) so that they will be able to take the necessary actions.</p>
+        </div>
+      </article>
+
+      <!-- Section 10 -->
+      <article class="policy-section" id="security">
+        <div class="section-header">
+          <span class="section-num">10</span>
+          <h2 class="section-title">Security</h2>
+        </div>
+        <div class="section-body">
+          <p>The Service Provider is concerned about safeguarding the confidentiality of your information. The Service Provider provides physical, electronic, and procedural safeguards to protect information the Service Provider processes and maintains.</p>
+        </div>
+      </article>
+
+      <!-- Section 11 -->
+      <article class="policy-section" id="breach">
+        <div class="section-header">
+          <span class="section-num">11</span>
+          <h2 class="section-title">Data Breach Notification</h2>
+        </div>
+        <div class="section-body">
+          <p>If a data breach occurs that affects your personal data, the Service Provider will notify you in accordance with applicable legal requirements, including, where required, providing information about the nature of the breach and the steps being taken to address it.</p>
+        </div>
+      </article>
+
+      <!-- Section 12 -->
+      <article class="policy-section" id="changes">
+        <div class="section-header">
+          <span class="section-num">12</span>
+          <h2 class="section-title">Changes</h2>
+        </div>
+        <div class="section-body">
+          <p>The Service Provider may update this Privacy Policy from time to time. The Service Provider will notify you of material changes by posting the updated Privacy Policy with an effective date. Where required by law, the Service Provider will seek your consent to material changes before they take effect.</p>
+          <p>Previous versions of this Privacy Policy will be maintained and made available upon request by contacting the Service Provider at <a href="mailto:astadhyayi.agency@gmail.com">astadhyayi.agency@gmail.com</a>.</p>
+          <p><strong>This privacy policy is effective as of 2026-07-26.</strong></p>
+        </div>
+      </article>
+
+      <!-- Section 13 -->
+      <article class="policy-section" id="consent">
+        <div class="section-header">
+          <span class="section-num">13</span>
+          <h2 class="section-title">Your Consent</h2>
+        </div>
+        <div class="section-body">
+          <p>Where processing is based on consent, you provide that consent by affirmatively opting in to the relevant feature or action. You may withdraw consent at any time without affecting processing carried out before withdrawal. Processing based on other lawful bases is carried out as described above.</p>
+        </div>
+      </article>
+
+      <!-- Section 14 -->
+      <article class="policy-section" id="contact">
+        <div class="section-header">
+          <span class="section-num">14</span>
+          <h2 class="section-title">Contact Us</h2>
+        </div>
+        <div class="section-body">
+          <p>If you have any questions regarding privacy while using the Application, or have questions about the practices, please contact the Service Provider via email at:</p>
+          <div class="email-highlight-box">
+            <span class="email-address">astadhyayi.agency@gmail.com</span>
+            <button class="btn-action" onclick="copyContactEmail()">
+              <svg viewBox="0 0 24 24"><path d="M16 1H4c-1.1 0-2 .9-2 2v14h2V3h12V1zm3 4H8c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h11c1.1 0 2-.9 2-2V7c0-1.1-.9-2-2-2zm0 16H8V7h11v14z"/></svg>
+              <span>Copy Email Address</span>
+            </button>
+          </div>
+        </div>
+      </article>
+
+    </main>
+  </div>
+
+  <!-- Page Footer -->
+  <footer class="page-footer">
+    <div class="footer-inner">
+      <p class="footer-dev">Queen Master &bull; Developed by Bhavy</p>
+      <p>Service Provider: Astadhyayi &bull; Effective Date: July 26, 2026</p>
+    </div>
+  </footer>
+
+  <!-- Toast Notification element -->
+  <div class="toast" id="toast" role="status" aria-live="polite">Email copied to clipboard!</div>
+
+  <!-- Pure Vanilla JavaScript for Interactivity and TOC Scroll Spy -->
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      // 1. Mobile TOC Menu Toggle
+      const mobileTocToggle = document.getElementById('mobileTocToggle');
+      const mobileTocMenu = document.getElementById('mobileTocMenu');
+      
+      if (mobileTocToggle && mobileTocMenu) {
+        mobileTocToggle.addEventListener('click', function() {
+          const isOpen = mobileTocMenu.classList.toggle('open');
+          mobileTocToggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+        });
+
+        mobileTocMenu.querySelectorAll('a').forEach(function(link) {
+          link.addEventListener('click', function() {
+            mobileTocMenu.classList.remove('open');
+            mobileTocToggle.setAttribute('aria-expanded', 'false');
+          });
+        });
+      }
+
+      // 2. Active Section ScrollSpy via IntersectionObserver
+      const sections = document.querySelectorAll('.policy-section');
+      const navLinks = document.querySelectorAll('.toc-link');
+      const mobileLinks = document.querySelectorAll('#mobileTocMenu a');
+
+      const observerOptions = {
+        root: null,
+        rootMargin: '-10% 0px -70% 0px',
+        threshold: 0
+      };
+
+      const observer = new IntersectionObserver(function(entries) {
+        entries.forEach(function(entry) {
+          if (entry.isIntersecting) {
+            const id = entry.target.getAttribute('id');
+            
+            navLinks.forEach(function(link) {
+              if (link.getAttribute('href') === '#' + id) {
+                link.classList.add('active');
+                link.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+              } else {
+                link.classList.remove('active');
+              }
+            });
+
+            mobileLinks.forEach(function(link) {
+              if (link.getAttribute('href') === '#' + id) {
+                link.classList.add('active');
+              } else {
+                link.classList.remove('active');
+              }
+            });
+          }
+        });
+      }, observerOptions);
+
+      sections.forEach(function(section) {
+        observer.observe(section);
+      });
+
+      // 3. Desktop TOC Search / Filter
+      const searchInput = document.getElementById('tocSearchInput');
+      const tocItems = document.querySelectorAll('#desktopTocList li');
+
+      if (searchInput) {
+        searchInput.addEventListener('input', function(e) {
+          const term = e.target.value.toLowerCase().trim();
+          tocItems.forEach(function(item) {
+            const text = item.textContent.toLowerCase();
+            if (text.includes(term)) {
+              item.style.display = 'block';
+            } else {
+              item.style.display = 'none';
+            }
+          });
+        });
+      }
+
+      // 4. Copy Email Functionality
+      const email = 'astadhyayi.agency@gmail.com';
+      const copyBtn = document.getElementById('copyEmailBtn');
+
+      window.copyContactEmail = function() {
+        if (navigator.clipboard && window.isSecureContext) {
+          navigator.clipboard.writeText(email).then(showToast).catch(fallbackCopy);
+        } else {
+          fallbackCopy();
+        }
+      };
+
+      if (copyBtn) {
+        copyBtn.addEventListener('click', window.copyContactEmail);
+      }
+
+      function fallbackCopy() {
+        const tempInput = document.createElement('input');
+        tempInput.value = email;
+        document.body.appendChild(tempInput);
+        tempInput.select();
+        document.execCommand('copy');
+        document.body.removeChild(tempInput);
+        showToast();
+      }
+
+      function showToast() {
+        const toast = document.getElementById('toast');
+        if (toast) {
+          toast.classList.add('show');
+          setTimeout(function() {
+            toast.classList.remove('show');
+          }, 3000);
+        }
+      }
+    });
+  </script>
+</body>
+</html>
